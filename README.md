@@ -12,7 +12,7 @@ O Scarpa Lab é um espaço onde ideias ganham vida através do código, com foco
 
 ## 👤 Dono / Criador
 
-- **Nome:** [O TEU NOME OU ALCUNHA]
+- **Nome:** [Scarpa Dev]
 - **Função:** Programador & Criador do projeto
 - **Contacto:** (em breve — Discord / Email)
 
